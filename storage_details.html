@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV | Industrial Storage</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Montserrat:wght@300;600&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0a0a0a; color: #eee; font-family: 'Montserrat', sans-serif; }
+
+        nav { padding: 30px 8%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #222; }
+        .logo { font-family: 'Cinzel'; color: #c5a059; text-decoration: none; font-size: 20px; letter-spacing: 2px; }
+
+        .main-container { max-width: 1100px; margin: 60px auto; padding: 0 5%; }
+        
+        .hero-box {
+            border: 1px solid #333;
+            padding: 60px;
+            background: #0d0d0d;
+            position: relative;
+        }
+
+        h1 { font-family: 'Cinzel'; font-size: 3rem; color: #c5a059; margin-bottom: 20px; }
+        .desc { color: #888; font-size: 1.1rem; margin-bottom: 40px; line-height: 1.6; }
+
+        /* Specs Grid */
+        .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .spec-item {
+            background: #111;
+            padding: 25px;
+            border-bottom: 2px solid #222;
+            transition: 0.3s;
+        }
+        .spec-item:hover { border-bottom-color: #c5a059; background: #151515; }
+        .spec-item span { display: block; color: #c5a059; font-size: 10px; letter-spacing: 2px; margin-bottom: 5px; }
+        .spec-item strong { font-size: 1.1rem; }
+
+        /* Fixed Button Link */
+        .btn-action {
+            margin-top: 50px;
+            padding: 18px 45px;
+            background: #c5a059;
+            color: black;
+            border: none;
+            font-weight: bold;
+            letter-spacing: 2px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        .btn-action:hover { background: white; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">ETERNAL VENUES</a>
+        <a href="services.html" style="color:#555; text-decoration:none; font-size:12px;">← SERVICES</a>
+    </nav>
+
+    <div class="main-container">
+        <div class="hero-box">
+            <h1>INDUSTRIAL GODOWNS</h1>
+            <p class="desc">High-capacity, climate-controlled warehousing solutions designed for high-security logistics and inventory management.</p>
+
+            <div class="specs">
+                <div class="spec-item"><span>SECURITY</span><strong>24/7 ARMED</strong></div>
+                <div class="spec-item"><span>HEIGHT</span><strong>30 FT CEILING</strong></div>
+                <div class="spec-item)<span>POWER</span><strong>3-PHASE READY</strong></div>
+                <div class="spec-item"><span>FLOOR</span><strong>EPOXY COATED</strong></div>
+            </div>
+
+            <button class="btn-action" onclick="goToBooking()">Request Quote</button>
+        </div>
+    </div>
+
+    <script>
+        function goToBooking() {
+            console.log("Navigating to booking...");
+            // Make sure booking.html exists in your folder!
+            window.location.href = 'booking.html';
+        }
+    </script>
+<footer style="background: #050505; color: white; padding: 80px 8% 40px 8%; border-top: 1px solid #1a1a1a; margin-top: 100px; font-family: 'Montserrat', sans-serif;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 50px; margin-bottom: 60px;">
+            
+            <div>
+                <h3 style="font-family: 'Cinzel'; color: #c5a059; margin-bottom: 20px; letter-spacing: 2px;">LOGISTICS HUB</h3>
+                <p style="color: #666; font-size: 13px; line-height: 1.8;">Secure, Grade-A industrial warehousing and inventory management solutions under the Eternal Venues network.</p>
+            </div>
+
+            <div>
+                <h4 style="font-family: 'Cinzel'; font-size: 14px; margin-bottom: 20px; color: #fff;">QUICK ACCESS</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 10px;"><a href="index.html" style="color: #888; text-decoration: none; font-size: 13px;">Home Portal</a></li>
+                    <li style="margin-bottom: 10px;"><a href="services.html" style="color: #888; text-decoration: none; font-size: 13px;">All Services</a></li>
+                    <li style="margin-bottom: 10px;"><a href="partner.html" style="color: #888; text-decoration: none; font-size: 13px;">List Your Property</a></li>
+                    <li style="margin-bottom: 10px;"><a href="contact.html" style="color: #888; text-decoration: none; font-size: 13px;">Support</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 style="font-family: 'Cinzel'; font-size: 14px; margin-bottom: 20px; color: #fff;">OTHER VENUES</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 10px;"><a href="wedding_details.html" style="color: #888; text-decoration: none; font-size: 13px;">Grand Wedding Halls</a></li>
+                    <li style="margin-bottom: 10px;"><a href="guest_details.html" style="color: #888; text-decoration: none; font-size: 13px;">Executive Suites</a></li>
+                    <li style="margin-bottom: 10px;"><a href="gallery.html" style="color: #888; text-decoration: none; font-size: 13px;">Visual Gallery</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 style="font-family: 'Cinzel'; font-size: 14px; margin-bottom: 20px; color: #fff;">SECURITY 24/7</h4>
+                <p style="color: #888; font-size: 13px; line-height: 1.8;">
+                    On-Site Surveillance Active<br>
+                    industrial@eternalvenues.com<br>
+                    +91 98765 43210
+                </p>
+            </div>
+        </div>
+
+        <div style="border-top: 1px solid #1a1a1a; display: flex; justify-content: space-between; align-items: center; padding-top: 30px;">
+            <p style="color: #444; font-size: 10px; letter-spacing: 1px;">&copy; 2026 ETERNAL VENUES | INDUSTRIAL DIVISION</p>
+            <div style="display: flex; gap: 20px;">
+                 <a href="index.html" style="color: #c5a059; text-decoration: none; font-size: 10px; letter-spacing: 2px;">HOME</a>
+                 <a href="booking.html" style="color: #c5a059; text-decoration: none; font-size: 10px; letter-spacing: 2px;">BOOKING</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

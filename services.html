@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV | The Collection</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Montserrat:wght@300;500&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #050505; color: white; font-family: 'Montserrat', sans-serif; }
+
+        nav { 
+            padding: 30px 8%; display: flex; justify-content: space-between; align-items: center; 
+            border-bottom: 1px solid #1a1a1a; background: #000;
+        }
+        .logo { font-family: 'Cinzel'; color: #c5a059; text-decoration: none; font-size: 22px; letter-spacing: 3px; }
+
+        .container { padding: 80px 8%; text-align: center; }
+        h1 { font-family: 'Cinzel'; font-size: 3.5rem; color: #c5a059; margin-bottom: 50px; }
+
+        .services-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+        }
+
+        /* Service Card Style */
+        .s-card {
+            background: #0a0a0a;
+            border: 1px solid #222;
+            padding: 60px 40px;
+            transition: 0.5s cubic-bezier(0.17, 0.67, 0.83, 0.67);
+            text-decoration: none;
+            color: white;
+            display: block;
+        }
+
+        .s-card:hover {
+            border-color: #c5a059;
+            transform: translateY(-15px);
+            background: #111;
+        }
+
+        .s-card h2 { font-family: 'Cinzel'; color: #c5a059; font-size: 1.8rem; margin-bottom: 15px; }
+        .s-card p { color: #777; line-height: 1.6; margin-bottom: 25px; }
+        
+        .arrow-link { color: white; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; }
+        .s-card:hover .arrow-link { color: #c5a059; }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">ETERNAL VENUES</a>
+        <a href="index.html" style="color:#555; text-decoration:none; font-size:11px;">BACK TO HOME</a>
+    </nav>
+
+    <div class="container">
+        <h1>OUR <span style="color:white">SERVICES</span></h1>
+        
+        <div class="services-grid">
+            <a href="wedding_details.html" class="s-card">
+                <h2>Wedding Halls</h2>
+                <p>Luxury ballrooms and floral decors curated for royal celebrations.</p>
+                <span class="arrow-link">View Details →</span>
+            </a>
+
+            <a href="storage_details.html" class="s-card">
+                <h2>Storage Godowns</h2>
+                <p>High-security industrial warehousing for business logistics.</p>
+                <span class="arrow-link">View Details →</span>
+            </a>
+
+            <a href="guest_details.html" class="s-card">
+                <h2>Guest Stays</h2>
+                <p>Premium boutique suites for your distinguished guests.</p>
+                <span class="arrow-link">View Details →</span>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Log to confirm the page is linked correctly
+        console.log("Services page loaded successfully.");
+        
+        // Simple function to alert the user if they click an empty link
+        const cards = document.querySelectorAll('.s-card');
+        cards.forEach(card => {
+            card.addEventListener('click', function(e) {
+                console.log("Navigating to: " + this.getAttribute('href'));
+            });
+        });
+    </script>
+
+</body>
+</html>

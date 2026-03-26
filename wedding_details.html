@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV | The Grand Ballroom Details</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #050505; color: #ffffff; font-family: 'Montserrat', sans-serif; line-height: 1.6; }
+
+        /* Header Navigation */
+        nav { padding: 30px 5%; display: flex; justify-content: space-between; border-bottom: 1px solid #1a1a1a; }
+        .logo { font-family: 'Cinzel'; color: #c5a059; text-decoration: none; font-size: 22px; letter-spacing: 3px; }
+
+        /* Hero Image Section */
+        .detail-hero {
+            height: 60vh;
+            background: linear-gradient(to bottom, transparent, #050505), 
+                        url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Content Layout */
+        .content-wrapper { padding: 0 10% 100px 10%; margin-top: -100px; }
+        .title-block { margin-bottom: 50px; }
+        .title-block h1 { font-family: 'Cinzel'; font-size: 4rem; color: #c5a059; margin-bottom: 10px; }
+        .tagline { font-size: 1.2rem; color: #888; letter-spacing: 2px; text-transform: uppercase; }
+
+        /* Specification Grid */
+        .specs-container { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 40px; 
+            border-top: 1px solid #222; 
+            padding-top: 50px; 
+        }
+
+        .spec-card { 
+            background: #0f0f0f; 
+            padding: 30px; 
+            border-left: 2px solid #c5a059; 
+            transition: 0.3s;
+        }
+        .spec-card:hover { background: #1a1a1a; }
+        .spec-card h3 { font-family: 'Cinzel'; color: #c5a059; margin-bottom: 10px; font-size: 1.4rem; }
+        .spec-card p { color: #aaa; font-size: 0.9rem; }
+
+        /* Booking CTA Button */
+        .cta-container { margin-top: 60px; text-align: center; }
+        .btn-gold { 
+            background: #c5a059; color: black; padding: 20px 60px; 
+            text-decoration: none; font-weight: bold; letter-spacing: 2px; 
+            display: inline-block; transition: 0.4s; border: none; cursor: pointer;
+        }
+        .btn-gold:hover { background: white; transform: scale(1.05); }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">ETERNAL VENUES</a>
+        <a href="services.html" style="color:#555; text-decoration:none; font-size:12px;">BACK TO SERVICES</a>
+    </nav>
+
+    <div class="detail-hero"></div>
+
+    <div class="content-wrapper">
+        <div class="title-block">
+            <p class="tagline">Premium Wedding Hall</p>
+            <h1>THE GRAND BALLROOM</h1>
+        </div>
+
+        <div class="specs-container">
+            <div class="spec-card">
+                <h3>Capacity</h3>
+                <p>Designed to host up to 1,500 guests with flexible seating arrangements for banquets or theater-style events.</p>
+            </div>
+            <div class="spec-card">
+                <h3>Interiors</h3>
+                <p>Hand-carved gold leaf moldings, Swarovski chandeliers, and imported Italian marble flooring.</p>
+            </div>
+            <div class="spec-card">
+                <h3>Climate & Sound</h3>
+                <p>Fully soundproofed walls and ultra-quiet smart air conditioning to keep the focus on your celebration.</p>
+            </div>
+            <div class="spec-card">
+                <h3>Bridal Suite</h3>
+                <p>Includes a private, luxury dressing room with a full-length vanity and direct stage access.</p>
+            </div>
+        </div>
+
+        <div class="cta-container">
+            <button class="btn-gold" id="bookBtn">RESERVE THIS VENUE</button>
+        </div>
+    </div>
+
+    <script>
+        // 1. Get the button element
+        const bookBtn = document.getElementById('bookBtn');
+
+        // 2. Add a click event
+        bookBtn.addEventListener('click', function() {
+            // Log for debugging
+            console.log("Redirecting to booking page...");
+            
+            // Redirect the user to the booking page
+            window.location.href = 'booking.html';
+        });
+
+        // 3. Simple scroll effect (Console check)
+        window.onscroll = function() {
+            if (window.scrollY > 50) {
+                console.log("User is exploring details...");
+            }
+        };
+    </script>
+<footer style="background: #050505; color: white; padding: 80px 8% 40px 8%; border-top: 1px solid #1a1a1a; margin-top: 100px; font-family: 'Montserrat', sans-serif;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 50px; margin-bottom: 60px;">
+            
+            <div>
+                <h3 style="font-family: 'Cinzel'; color: #c5a059; margin-bottom: 20px; letter-spacing: 2px;">ETERNAL VENUES</h3>
+                <p style="color: #666; font-size: 13px; line-height: 1.8;">The gold standard in luxury wedding hosting and industrial logistics.</p>
+            </div>
+
+            <div>
+                <h4 style="font-family: 'Cinzel'; font-size: 14px; margin-bottom: 20px; color: #fff;">EXPLORE</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 10px;"><a href="index.html" style="color: #888; text-decoration: none; font-size: 13px; transition: 0.3s;">Home</a></li>
+                    <li style="margin-bottom: 10px;"><a href="gallery.html" style="color: #888; text-decoration: none; font-size: 13px;">Wedding Gallery</a></li>
+                    <li style="margin-bottom: 10px;"><a href="about.html" style="color: #888; text-decoration: none; font-size: 13px;">Our Philosophy</a></li>
+                    <li style="margin-bottom: 10px;"><a href="contact.html" style="color: #888; text-decoration: none; font-size: 13px;">Inquire Now</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 style="font-family: 'Cinzel'; font-size: 14px; margin-bottom: 20px; color: #fff;">OTHER ASSETS</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 10px;"><a href="storage_details.html" style="color: #888; text-decoration: none; font-size: 13px;">Storage Godowns</a></li>
+                    <li style="margin-bottom: 10px;"><a href="guest_details.html" style="color: #888; text-decoration: none; font-size: 13px;">Guest Suites</a></li>
+                    <li style="margin-bottom: 10px;"><a href="partner.html" style="color: #888; text-decoration: none; font-size: 13px;">Partner with Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 style="font-family: 'Cinzel'; font-size: 14px; margin-bottom: 20px; color: #fff;">RESERVATIONS</h4>
+                <p style="color: #888; font-size: 13px; line-height: 1.8;">
+                    Mon - Sat: 10AM - 8PM<br>
+                    bookings@eternalvenues.com<br>
+                    +91 98765 43210
+                </p>
+            </div>
+        </div>
+
+        <div style="border-top: 1px solid #1a1a1a; display: flex; justify-content: space-between; align-items: center; padding-top: 30px;">
+            <p style="color: #444; font-size: 10px; letter-spacing: 1px;">&copy; 2026 ETERNAL VENUES. ALL RIGHTS RESERVED.</p>
+            <a href="index.html" style="color: #c5a059; text-decoration: none; font-size: 10px; letter-spacing: 2px; border: 1px solid #c5a059; padding: 5px 15px;">EXIT TO HOME</a>
+        </div>
+    </footer>
+
+</body>
+</html>

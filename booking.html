@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EV | Secure Booking Portal</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Montserrat:wght@300;600&display=swap');
+        body { background: #050505; color: white; font-family: 'Montserrat'; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+        .booking-card { border: 1px solid #c5a059; padding: 50px; width: 450px; background: #0a0a0a; text-align: center; }
+        h1 { font-family: 'Cinzel'; color: #c5a059; margin-bottom: 30px; letter-spacing: 3px; }
+        select, input { width: 100%; padding: 15px; margin: 10px 0; background: #111; border: 1px solid #222; color: white; font-family: 'Montserrat'; }
+        .price-display { font-size: 2.5rem; color: #c5a059; margin: 25px 0; font-weight: 300; }
+        .confirm-btn { background: #c5a059; color: black; border: none; width: 100%; padding: 18px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .confirm-btn:hover { background: white; }
+        .back-link { display: block; margin-top: 20px; color: #444; text-decoration: none; font-size: 10px; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <div class="booking-card">
+        <h1>RESERVATION</h1>
+        <select id="venueType" onchange="calculate()">
+            <option value="60000">Wedding Ballroom (₹60k)</option>
+            <option value="15000">Industrial Godown (₹15k)</option>
+            <option value="12000">Luxury Guest Suite (₹12k)</option>
+        </select>
+        
+        <input type="number" id="days" value="1" min="1" oninput="calculate()" placeholder="Number of Days">
+        
+        <div class="price-display" id="totalPrice">₹60,000</div>
+        
+        <button class="confirm-btn" onclick="process()">CONFIRM BOOKING</button>
+        <a href="index.html" class="back-link">CANCEL & EXIT</a>
+    </div>
+
+    <script>
+        function calculate() {
+            const price = document.getElementById('venueType').value;
+            const days = document.getElementById('days').value;
+            const total = price * days;
+            document.getElementById('totalPrice').innerText = "₹" + total.toLocaleString();
+        }
+
+        function process() {
+            alert("Booking request sent! Our manager will call you shortly to verify dates.");
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

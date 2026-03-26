@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV | Partner Portal</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Montserrat:wght@300;600&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #050505; color: #fff; font-family: 'Montserrat', sans-serif; height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+
+        .partner-container {
+            width: 100%;
+            max-width: 550px;
+            padding: 50px;
+            background: #0a0a0a;
+            border: 1px solid #c5a059;
+            text-align: center;
+            box-shadow: 0 0 50px rgba(197, 160, 89, 0.1);
+        }
+
+        h1 { font-family: 'Cinzel'; color: #c5a059; font-size: 2.2rem; margin-bottom: 10px; }
+        .sub { color: #555; font-size: 11px; letter-spacing: 3px; margin-bottom: 40px; }
+
+        /* Form Inputs */
+        .input-group { margin-bottom: 20px; text-align: left; }
+        label { display: block; color: #c5a059; font-size: 10px; margin-bottom: 5px; letter-spacing: 1px; }
+        
+        input, select {
+            width: 100%;
+            padding: 12px;
+            background: #111;
+            border: 1px solid #222;
+            color: white;
+            font-family: 'Montserrat';
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus { border-color: #c5a059; }
+
+        /* JS-Driven Button */
+        .btn-submit {
+            width: 100%;
+            padding: 18px;
+            background: #c5a059;
+            color: black;
+            border: none;
+            font-weight: bold;
+            letter-spacing: 2px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.4s;
+        }
+
+        .btn-submit:hover { background: white; }
+        .back-home { display: block; margin-top: 25px; color: #333; text-decoration: none; font-size: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="partner-container">
+        <h1>PARTNER NETWORK</h1>
+        <p class="sub">PROPERTY LISTING PORTAL</p>
+
+        <form id="pForm">
+            <div class="input-group">
+                <label>OWNER NAME</label>
+                <input type="text" id="pName" placeholder="Full Legal Name" required>
+            </div>
+            
+            <div class="input-group">
+                <label>PROPERTY TYPE</label>
+                <select>
+                    <option>Wedding Hall / Banquet</option>
+                    <option>Industrial Godown</option>
+                    <option>Boutique Guesthouse</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>LOCATION</label>
+                <input type="text" placeholder="City / Area" required>
+            </div>
+
+            <button type="submit" class="btn-submit">SUBMIT APPLICATION</button>
+            <a href="index.html" class="back-home">CANCEL & RETURN HOME</a>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('pForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('pName').value;
+            
+            // Logic: Immediate feedback
+            alert("Verification initiated for: " + name + ". Our acquisition team will reach out via your registered contact.");
+            
+            // Redirection back to Home
+            window.location.href = 'index.html';
+        });
+    </script>
+
+</body>
+</html>
